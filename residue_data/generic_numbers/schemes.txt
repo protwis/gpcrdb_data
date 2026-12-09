@@ -10,7 +10,7 @@ gpcrdbb GPCRdb(B) "GPCRdb (Class B)"    woot
 gpcrdbc GPCRdb(C) "GPCRdb (Class C)"    pin
 gpcrdbf GPCRdb(F) "GPCRdb (Class F)"    wang
 gpcrdbd	GPCRdb(D) "GPCRdb (Class D1)"	fungal
-gpcrdbt GPCRdb(T) "GPCRdb (Class T2)"	taste
+gpcrdbt GPCRdb(T2) "GPCRdb (Class T2)"	taste
 oli Oliveira    "Oliveira"
 bs  BS  "Baldwin-Schwartz"
 ecd ECD "Class B GPCR Extracellular domain"
