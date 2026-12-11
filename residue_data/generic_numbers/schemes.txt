@@ -3,12 +3,14 @@ bw  BW  "Ballesteros-Weinstein (Class A)"
 woot    Wootten "Wootten (Class B)"
 pin Pin "Pin (Class C)"
 wang    Wang    "Wang (Class F)"
-fungal	Fungal	"Fungal (Class D)"
+fungal	Fungal	"Fungal (Class D1)"
+taste	Taste2	"Taste2 (Class T2)"
 gpcrdba GPCRdb(A) "GPCRdb (Class A)"    bw
 gpcrdbb GPCRdb(B) "GPCRdb (Class B)"    woot
 gpcrdbc GPCRdb(C) "GPCRdb (Class C)"    pin
 gpcrdbf GPCRdb(F) "GPCRdb (Class F)"    wang
-gpcrdbd	GPCRdb(D) "GPCRdb (Class D)"	fungal
+gpcrdbd	GPCRdb(D) "GPCRdb (Class D1)"	fungal
+gpcrdbt GPCRdb(T2) "GPCRdb (Class T2)"	taste
 oli Oliveira    "Oliveira"
 bs  BS  "Baldwin-Schwartz"
 ecd ECD "Class B GPCR Extracellular domain"

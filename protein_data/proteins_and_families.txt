@@ -916,7 +916,7 @@ Class O2 (Olfactory/extra-nasal 2) | gpcrdba
             "gpcr","","Odorant receptors","","OR14J1","","","","","","","","","","","Q9UGF5","","","","","","","","","","","","","","","","",""
             "gpcr","","Odorant receptors","","OR14K1","","","","","","","","","","","Q8NGZ2","","","","","","","","","","","","","","","","",""
             "gpcr","","Odorant receptors","","OR14L1","","","","","","","","","","","Q8NHC6","","","","","","","","","","","","","","","","",""
-Class T2 (Taste 2) | gpcrdba
+Class T2 (Taste 2) | gpcrdbt
     Tastant receptors
         Taste 2 receptors
             "gpcr","117","Taste 2 receptors","659","TAS2R1","","","","T2R1|TRB7|taste receptor, type 2, member 1","14909","TAS2R1","taste 2 receptor member 1","","NM_019599","","Q9NYW7","50834","","","","","","","","","","","","","","","",""
